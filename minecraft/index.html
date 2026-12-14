@@ -118,7 +118,7 @@
   <section class="card">
     <div class="card-head">
       <div class="addr">
-        <span class="mono">minecraft.intermedia.lol</span>
+        <span class="mono">jollyuap.intermedia.lol</span>
         <button class="btn btn-outline" id="copy" type="button">Kopiuj</button>
       </div>
     </div>
@@ -154,13 +154,13 @@
         <li><span>Zainstaluj <a href="https://modrinth.com/app">Modrinth App</a> i zaloguj się kontem Microsoft.</span></li>
         <li><span>Kliknij <b>+</b>, potem <b>Import from file</b> i wskaż pobrany plik.</span></li>
         <li><span>W ustawieniach profilu daj 4 GB RAM.</span></li>
-        <li><span>Uruchom, wejdź w Multiplayer i dodaj serwer <code>minecraft.intermedia.lol</code>.</span></li>
+        <li><span>Uruchom, wejdź w Multiplayer i dodaj serwer <code>jollyuap.intermedia.lol</code>.</span></li>
       </ol>
       <ol class="steps" data-panel="prism" hidden>
         <li><span>Zainstaluj <a href="https://prismlauncher.org">Prism Launcher</a> i dodaj konto Microsoft.</span></li>
         <li><span><b>Add Instance</b>, potem <b>Import</b> i wskaż plik <code>.mrpack</code>.</span></li>
         <li><span>Edit, Settings, Java, maksymalnie 4 GB.</span></li>
-        <li><span>Uruchom, wejdź w Multiplayer i dodaj serwer <code>minecraft.intermedia.lol</code>.</span></li>
+        <li><span>Uruchom, wejdź w Multiplayer i dodaj serwer <code>jollyuap.intermedia.lol</code>.</span></li>
       </ol>
     </div>
   </section>
@@ -210,7 +210,7 @@ $("wake").addEventListener("submit", async (e) => {
 });
 
 $("copy").addEventListener("click", async () => {
-  try { await navigator.clipboard.writeText("minecraft.intermedia.lol"); $("copy").textContent = "Skopiowano"; }
+  try { await navigator.clipboard.writeText("jollyuap.intermedia.lol"); $("copy").textContent = "Skopiowano"; }
   catch { $("copy").textContent = "Zaznacz ręcznie"; }
   setTimeout(() => { $("copy").textContent = "Kopiuj"; }, 1500);
 });
